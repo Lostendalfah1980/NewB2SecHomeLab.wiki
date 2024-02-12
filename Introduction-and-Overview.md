@@ -1,0 +1,3 @@
+- Purpose of the homelab
+- High-level architecture overview
+- Goals and objectives
